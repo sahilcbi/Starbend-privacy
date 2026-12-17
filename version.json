@@ -1,0 +1,10 @@
+{
+  "latest": "0.97",
+  "min": "0.0",
+  "notes": [
+    "Much gentler start, and a much easier EASY",
+    "Energy refills slower",
+    "The tutorial hand points right at things",
+    "Fixed the game closing on Intel/AMD Chromebooks"
+  ]
+}
